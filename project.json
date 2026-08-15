@@ -1,0 +1,7 @@
+{
+  "name": "quiz-score-dashboard",
+  "title": "Quiz Score Dashboard",
+  "description": "Records quiz attempts and calculates average and best score.",
+  "kind": "web",
+  "index": 41
+}
